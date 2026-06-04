@@ -1,0 +1,6 @@
+{
+  "name": "Boohyun Seong Portfolio",
+  "description": "Portfolio and course registration for Boohyun Seong, IT veteran and AI Instructor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
